@@ -1,0 +1,7 @@
+Plaintext
+streamlit
+yfinance
+plotly
+pandas
+numpy
+requests
